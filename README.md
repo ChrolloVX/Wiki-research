@@ -380,6 +380,19 @@ The Federal Interagency Forum on Child and Family Statistics provides a broad an
 - [Wikipedia — Current events portal](https://en.wikipedia.org/wiki/Portal:Current_events)
 - [Wikipedia — List of current wars](https://en.wikipedia.org/wiki/List_of_current_wars)
 
+TikTok[a] is a Chinese social networking service and short-form online video platform. It hosts user-submitted videos, which range in duration from three seconds to 60 minutes.[4] It can be accessed through a mobile app or through its website. Despite being a Chinese-made app, TikTok is blocked in mainland China and Hong Kong, with Douyin being available there instead. While TikTok and Douyin share a similar user interface, the platforms operate separately.[5]
+
+Since its launch, TikTok has become one of the world's most popular social media platforms, using recommendation algorithms to connect content creators and influencers with new audiences.[6] In April 2020, TikTok surpassed two billion mobile downloads worldwide.[7] The popularity of TikTok has allowed viral trends in food, fashion, and music to take off and increase the platform's cultural impact worldwide.[8][9]
+
+TikTok has come under scrutiny due to data privacy violations, mental health concerns, misinformation, offensive content, addictive algorithm, its role during the Gaza war,[10][11][12] and, following its 2026 divestiture in the U.S., alleged censorship of criticism of Donald Trump and discussions of Jeffrey Epstein.[13] While TikTok remains accessible to users in most countries, a minority of countries (including China, India and Afghanistan) have implemented full or partial bans. Many other countries limit TikTok's use on government-issued devices for security or privacy reasons.[10][14]
+
+Corporate structure
+TikTok Ltd was incorporated in the Cayman Islands in the Caribbean and is based in both Singapore and Los Angeles.[15] It owns entities which are based respectively in Australia (which also runs the New Zealand business), United Kingdom (also owns subsidiaries in the European Union), and Singapore (owns operations in Southeast Asia and India).[16][17]
+
+A spin-off company, TikTok USDS Joint Venture LLC was formed on 22 January 2026 to handle TikTok and other ByteDance properties in the United States.[18] Oracle Corporation, MGX Fund Management Limited, Silver Lake each hold a 15% stake, ByteDance holds a 19.9% stake, and the remaining 35.1% is shared between Dell Technologies founder Michael Dell and Vastmere Strategic Investments.[19]
+
+Its parent company, Beijing-based ByteDance, is owned by founders and Chinese investors, other global investors, and employees.[20] One of ByteDance's main domestic subsidiaries is owned by Chinese state funds and entities through a 1% golden share.[21][22][23] Employees have reported that multiple overlaps exist between TikTok and ByteDance in terms of personnel management and product development.[24][25][26][27] TikTok says that since 2020, its US-based CEO is responsible for making important decisions, and has downplayed its China connection.[27]
+
 ## Suggested Pages
 
 - Politics and Elections
