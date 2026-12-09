@@ -12,6 +12,8 @@ Use these searches to find updates on a specific subject:
 - [Border and immigration](https://www.google.com/search?q=United+States+border+immigration+policy+news)
 - [Economy and labor](https://www.google.com/search?q=United+States+economy+employment+inflation+news)
 - [Technology and the internet](https://www.google.com/search?q=United+States+technology+internet+AI+policy+news)
+- [Consumer brands and retail](https://www.google.com/search?q=consumer+brands+retail+business+news)
+- [Companies and manufacturing](https://www.google.com/search?q=Apple+China+manufacturing+supply+chain+news)
 - [Science and health](https://www.google.com/search?q=United+States+science+public+health+news)
 - [Environment and climate](https://www.google.com/search?q=United+States+environment+climate+energy+news)
 - [Crime and public safety](https://www.google.com/search?q=United+States+crime+public+safety+news)
@@ -69,18 +71,65 @@ Monitor inflation, employment, wages, federal spending, trade, housing, manufact
 
 ### Technology and the Internet
 
-Follow innovation, cybersecurity, digital infrastructure, artificial intelligence, privacy, telecommunications, scientific computing, robotics, space technology, and platform regulation.
+Follow innovation, cybersecurity, digital infrastructure, artificial intelligence, privacy, telecommunications, scientific computing, robotics, space technology, consumer electronics, and platform regulation.
 
 - [National Institute of Standards and Technology](https://www.nist.gov/)
 - [Cybersecurity and Infrastructure Security Agency](https://www.cisa.gov/)
 - [Federal Communications Commission](https://www.fcc.gov/)
 - [Federal Trade Commission](https://www.ftc.gov/)
-- [NASA](https://www.nasa.gov/news/)
+- [Reuters — Technology](https://www.reuters.com/technology/)
+- [TechCrunch](https://techcrunch.com/)
+- [The Verge](https://www.theverge.com/)
+- [Wired](https://www.wired.com/)
 - [Wikipedia — Artificial intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence)
 - [Wikipedia — Cybersecurity](https://en.wikipedia.org/wiki/Computer_security)
 - [Wikipedia — Robotics](https://en.wikipedia.org/wiki/Robotics)
 - [Wikipedia — Internet in the United States](https://en.wikipedia.org/wiki/Internet_in_the_United_States)
 - [Wikipedia — Social media](https://en.wikipedia.org/wiki/Social_media)
+
+### Apple, Consumer Brands, and Major Companies
+
+Track product launches, earnings, advertising, retail, corporate strategy, labor, environmental commitments, competition, privacy, app-store policy, and new technologies. Official filings and company releases are useful for confirmed announcements, but independent reporting should verify market interpretation and future claims.
+
+- [Apple Newsroom](https://www.apple.com/newsroom/)
+- [Apple Investor Relations](https://investor.apple.com/)
+- [Apple SEC Filings](https://www.sec.gov/edgar/browse/?CIK=0000320193)
+- [Apple](https://en.wikipedia.org/wiki/Apple_Inc.)
+- [IPhone](https://en.wikipedia.org/wiki/IPhone)
+- [Apple Silicon](https://en.wikipedia.org/wiki/Apple_silicon)
+- [Retail](https://en.wikipedia.org/wiki/Retail)
+- [Brand](https://en.wikipedia.org/wiki/Brand)
+- [Advertising](https://en.wikipedia.org/wiki/Advertising)
+- [Ad Age](https://adage.com/)
+- [Business of Fashion](https://www.businessoffashion.com/)
+- [NielsenIQ](https://nielseniq.com/global/en/)
+- [Wikipedia — Multinational corporation](https://en.wikipedia.org/wiki/Multinational_corporation)
+- [Wikipedia — Consumer electronics](https://en.wikipedia.org/wiki/Consumer_electronics)
+- [Wikipedia — Consumer market](https://en.wikipedia.org/wiki/Consumer_market)
+
+### China Manufacturing, Supply Chains, and International Business
+
+Cover factories, exports, supplier concentration, component availability, logistics, tariffs, industrial policy, labor, environmental practices, and efforts to move production among China, India, Vietnam, Mexico, and other countries. Confirm trade and production figures through government statistics, customs records, company filings, and reputable financial reporting.
+
+- [China — Ministry of Industry and Information Technology](http://en.miit.gov.cn/)
+- [China — National Bureau of Statistics](https://www.stats.gov.cn/english/)
+- [U.S. Customs and Border Protection — Trade](https://www.cbp.gov/trade)
+- [U.S. Census Bureau — International Trade](https://www.census.gov/foreign-trade/)
+- [U.S. Department of Commerce — International Trade Administration](https://www.trade.gov/)
+- [World Trade Organization](https://www.wto.org/)
+- [Supply Chain Management Review](https://www.scmr.com/)
+- [The Loadstar](https://theloadstar.com/)
+- [Journal of Commerce](https://www.joc.com/)
+- [Financial Times — Technology](https://www.ft.com/technology)
+- [Reuters — Business](https://www.reuters.com/business/)
+- [Bloomberg](https://www.bloomberg.com/)
+- [Wikipedia — Manufacturing in China](https://en.wikipedia.org/wiki/Manufacturing_in_China)
+- [Wikipedia — Foxconn](https://en.wikipedia.org/wiki/Foxconn)
+- [Wikipedia — Supply chain](https://en.wikipedia.org/wiki/Supply_chain)
+- [Wikipedia — Global supply chain](https://en.wikipedia.org/wiki/Global_supply_chain)
+- [Wikipedia — Outsourcing](https://en.wikipedia.org/wiki/Outsourcing)
+- [Wikipedia — Tariffs](https://en.wikipedia.org/wiki/Tariff)
+- [Wikipedia — China–United States relations](https://en.wikipedia.org/wiki/China%E2%80%93United_States_relations)
 
 ### Science and Health
 
@@ -215,11 +264,12 @@ Report diplomacy, foreign policy, conflict, trade, international organizations, 
 
 ## Recent-Events Checklist
 
-Before publishing or linking a developing story, check:
+Before publishing or linking to a developing story, check:
 
 - Whether a federal or state agency has issued a release or dataset
-- Whether the claim appears in a major public record, court filing, press conference, or peer-reviewed report
-- Whether a border, immigration, military, disaster, economic, or policy claim reflects a proposed measure or an actual change
+- Whether the claim appears in a major public record, court filing, press conference, peer-reviewed report, earnings release, or customs record
+- Whether a border, immigration, military, disaster, economic, manufacturing, or policy claim reflects a proposal or an actual change
+- Whether business claims distinguish confirmed contracts and shipments from forecasts or rumors
 - Whether the report distinguishes confirmed events from allegations, forecasts, or analysis
 - Whether the report identifies the affected area, date, population, and source
 - Whether named people or affected minors are protected appropriately
@@ -235,12 +285,13 @@ The Federal Interagency Forum on Child and Family Statistics provides a broad an
 
 - **Distinguish allegations from findings:** News reports may describe accusations, investigations, or arrests. A court finding or official determination is stronger evidence than an allegation alone.
 - **Protect minors:** Do not publish names, faces, addresses, school details, medical information, or other identifying data about affected children unless a reputable source and lawful permission support publication.
-- **Preserve uncertainty:** Clearly mark estimates, incomplete datasets, proposed legislation, state differences, and changes that are not yet final.
-- **Prefer primary sources:** For statistics, use federal or state agency reports rather than secondary summaries.
-- **Check dates:** Revisit agency reports and newsroom updates before citing them.
+- **Preserve uncertainty:** Clearly mark estimates, incomplete datasets, proposed legislation, state differences, forecasts, and changes that are not yet final.
+- **Prefer primary sources:** For statistics, use federal, state, company, customs, or regulatory reports rather than secondary summaries.
+- **Check dates:** Revisit agency reports, company updates, earnings releases, and newsroom updates before citing them.
 - **Avoid misleading averages:** Identify geographic scope, sampling methods, definitions, and confidence intervals where relevant.
 - **Separate news from analysis:** Distinguish reporting, official statements, opinion, forecasts, and expert commentary.
 - **Compare reference and news sources:** Wikipedia can provide context, while primary sources and reputable news organizations should verify current events.
+- **Company announcements are not independent verification:** Read earnings releases and filings, but compare them with regulators and independent reporting.
 
 ## Reliable Sources
 
@@ -250,6 +301,7 @@ The Federal Interagency Forum on Child and Family Statistics provides a broad an
 - [U.S. Department of Homeland Security](https://www.dhs.gov/news)
 - [U.S. Bureau of Labor Statistics](https://www.bls.gov/)
 - [Federal Reserve](https://www.federalreserve.gov/)
+- [U.S. Census Bureau — International Trade](https://www.census.gov/foreign-trade/)
 - [National Institutes of Health](https://www.nih.gov/)
 - [Centers for Disease Control and Prevention](https://www.cdc.gov/)
 - [U.S. Environmental Protection Agency](https://www.epa.gov/)
@@ -261,6 +313,14 @@ The Federal Interagency Forum on Child and Family Statistics provides a broad an
 - [U.S. Department of State](https://www.state.gov/)
 - [NASA](https://www.nasa.gov/news/)
 - [National Transportation Safety Board](https://www.ntsb.gov/)
+- [Apple Newsroom](https://www.apple.com/newsroom/)
+- [Apple Investor Relations](https://investor.apple.com/)
+- [SEC — Apple filings](https://www.sec.gov/edgar/browse/?CIK=0000320193)
+- [Reuters — Technology](https://www.reuters.com/technology/)
+- [Reuters — Business](https://www.reuters.com/business/)
+- [Financial Times](https://www.ft.com/)
+- [Bloomberg](https://www.bloomberg.com/)
+- [WTO](https://www.wto.org/)
 - [Wikipedia — Main Page](https://en.wikipedia.org/wiki/Main_Page)
 - [Wikipedia — Current events portal](https://en.wikipedia.org/wiki/Portal:Current_events)
 - [Wikipedia — List of current wars](https://en.wikipedia.org/wiki/List_of_current_wars)
@@ -271,6 +331,11 @@ The Federal Interagency Forum on Child and Family Statistics provides a broad an
 - Borders and Immigration
 - Economy and Labor
 - Technology and Artificial Intelligence
+- Apple and Consumer Electronics
+- China Manufacturing and Supply Chains
+- Consumer Brands and Retail
+- Major Companies and Markets
+- International Trade and Business
 - Science and Public Health
 - Environment and Climate
 - Crime and Public Safety
