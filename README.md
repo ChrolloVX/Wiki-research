@@ -1,6 +1,6 @@
 # United States News and Public Policy Research Wiki
 
-> **Scope:** Current U.S. developments across government, public safety, education, health, science, the economy, culture, borders and immigration, foreign affairs, disasters, and the environment.  
+> **Scope:** Current U.S. developments across government, public safety, education, health, science, the economy, culture, borders and immigration, foreign affairs, disasters, transportation, space, and the environment.  
 > **Information standard:** Prioritize primary government documents, official agency publications, established reference sources, and reputable reporting. Verify major claims with linked sources.
 
 ## Topic Search
@@ -19,13 +19,15 @@ Use these searches to find updates on a specific subject:
 - [Child safety and welfare](https://www.google.com/search?q=United+States+child+safety+welfare+news)
 - [Culture and society](https://www.google.com/search?q=United+States+culture+society+arts+news)
 - [Sports](https://www.google.com/search?q=United+States+sports+news)
+- [Space and astronomy](https://www.google.com/search?q=United+States+NASA+space+astronomy+news)
+- [Transportation](https://www.google.com/search?q=United+States+transportation+infrastructure+aviation+news)
 - [International affairs](https://www.google.com/search?q=United+States+international+relations+diplomacy+news)
 
 ## Broad News Categories
 
 ### Politics and Government
 
-Track elections, legislation, executive actions, public administration, civil rights, congressional investigations, and judicial developments through official records and agency announcements.
+Track elections, legislation, executive actions, public administration, civil rights, congressional investigations, federal courts, state government, and local government through official records and agency announcements.
 
 - [Congress.gov — Legislation and congressional records](https://www.congress.gov/)
 - [Federal Register](https://www.federalregister.gov/)
@@ -33,10 +35,12 @@ Track elections, legislation, executive actions, public administration, civil ri
 - [USA.gov — Government information](https://www.usa.gov/)
 - [Wikipedia — Politics of the United States](https://en.wikipedia.org/wiki/Politics_of_the_United_States)
 - [Wikipedia — Elections in the United States](https://en.wikipedia.org/wiki/Elections_in_the_United_States)
+- [Wikipedia — Political parties in the United States](https://en.wikipedia.org/wiki/Political_parties_in_the_United_States)
+- [Wikipedia — Federal government of the United States](https://en.wikipedia.org/wiki/Federal_government_of_the_United_States)
 
 ### Borders and Immigration
 
-Monitor border security, asylum, visa systems, deportation policy, refugee admissions, humanitarian conditions, federal enforcement, and court challenges. Distinguish proposed rules from implemented policy and reported incidents from confirmed findings.
+Monitor border security, asylum, visa systems, deportation policy, refugee admissions, humanitarian conditions, federal enforcement, migration trends, citizenship, and court challenges. Distinguish proposed rules from implemented policy and reported incidents from confirmed findings.
 
 - [U.S. Customs and Border Protection](https://www.cbp.gov/newsroom)
 - [U.S. Immigration and Customs Enforcement](https://www.ice.gov/news)
@@ -44,11 +48,13 @@ Monitor border security, asylum, visa systems, deportation policy, refugee admis
 - [Office of Homeland Security Statistics](https://ohss.dhs.gov/topics/immigration)
 - [Executive Office for Immigration Review](https://www.justice.gov/eoir)
 - [Wikipedia — Immigration to the United States](https://en.wikipedia.org/wiki/Immigration_to_the_United_States)
-- [Wikipedia — United States border security](https://en.wikipedia.org/wiki/Illegal_immigration_to_the_United_States)
+- [Wikipedia — Illegal immigration to the United States](https://en.wikipedia.org/wiki/Illegal_immigration_to_the_United_States)
+- [Wikipedia — United States–Mexico border](https://en.wikipedia.org/wiki/Mexico%E2%80%93United_States_border)
+- [Wikipedia — United States refugee admissions](https://en.wikipedia.org/wiki/Refugees_in_the_United_States)
 
 ### Economy and Labor
 
-Monitor inflation, employment, wages, federal spending, trade, housing, manufacturing, interest rates, taxation, tariffs, and household economic conditions.
+Monitor inflation, employment, wages, federal spending, trade, housing, manufacturing, interest rates, taxation, tariffs, banking, recessions, consumer confidence, energy costs, and household economic conditions.
 
 - [U.S. Bureau of Labor Statistics](https://www.bls.gov/)
 - [U.S. Bureau of Economic Analysis](https://www.bea.gov/)
@@ -56,10 +62,14 @@ Monitor inflation, employment, wages, federal spending, trade, housing, manufact
 - [U.S. Census Bureau](https://www.census.gov/topics/economy.html)
 - [U.S. Department of the Treasury](https://home.treasury.gov/)
 - [Wikipedia — Economy of the United States](https://en.wikipedia.org/wiki/Economy_of_the_United_States)
+- [Wikipedia — Employment in the United States](https://en.wikipedia.org/wiki/Employment_in_the_United_States)
+- [Wikipedia — Inflation](https://en.wikipedia.org/wiki/Inflation)
+- [Wikipedia — Tariffs in the United States](https://en.wikipedia.org/wiki/Tariffs_in_the_United_States)
+- [Wikipedia — Federal budget of the United States](https://en.wikipedia.org/wiki/United_States_federal_budget)
 
 ### Technology and the Internet
 
-Follow innovation, cybersecurity, digital infrastructure, artificial intelligence, privacy, telecommunications, scientific computing, space, and platform regulation.
+Follow innovation, cybersecurity, digital infrastructure, artificial intelligence, privacy, telecommunications, scientific computing, robotics, space technology, and platform regulation.
 
 - [National Institute of Standards and Technology](https://www.nist.gov/)
 - [Cybersecurity and Infrastructure Security Agency](https://www.cisa.gov/)
@@ -68,6 +78,9 @@ Follow innovation, cybersecurity, digital infrastructure, artificial intelligenc
 - [NASA](https://www.nasa.gov/news/)
 - [Wikipedia — Artificial intelligence](https://en.wikipedia.org/wiki/Artificial_intelligence)
 - [Wikipedia — Cybersecurity](https://en.wikipedia.org/wiki/Computer_security)
+- [Wikipedia — Robotics](https://en.wikipedia.org/wiki/Robotics)
+- [Wikipedia — Internet in the United States](https://en.wikipedia.org/wiki/Internet_in_the_United_States)
+- [Wikipedia — Social media](https://en.wikipedia.org/wiki/Social_media)
 
 ### Science and Health
 
@@ -80,10 +93,13 @@ Prioritize peer-reviewed research and official public-health guidance. Separate 
 - [Food and Drug Administration](https://www.fda.gov/news-events)
 - [Wikipedia — Public health](https://en.wikipedia.org/wiki/Public_health)
 - [Wikipedia — Climate change](https://en.wikipedia.org/wiki/Climate_change)
+- [Wikipedia — Medicine](https://en.wikipedia.org/wiki/Medicine)
+- [Wikipedia — Epidemiology](https://en.wikipedia.org/wiki/Epidemiology)
+- [Wikipedia — Space exploration](https://en.wikipedia.org/wiki/Space_exploration)
 
 ### Environment, Climate, and Natural Disasters
 
-Cover air and water quality, extreme weather, ecosystems, conservation, energy, wildfires, hurricanes, earthquakes, disasters, and environmental justice with agency data and scientific assessments.
+Cover air and water quality, extreme weather, ecosystems, conservation, energy, wildfires, hurricanes, tornadoes, earthquakes, floods, disasters, and environmental justice with agency data and scientific assessments.
 
 - [U.S. Environmental Protection Agency](https://www.epa.gov/)
 - [National Weather Service](https://www.weather.gov/)
@@ -92,26 +108,61 @@ Cover air and water quality, extreme weather, ecosystems, conservation, energy, 
 - [FEMA News](https://www.fema.gov/press-library)
 - [Wikipedia — Natural disasters in the United States](https://en.wikipedia.org/wiki/List_of_natural_disasters_in_the_United_States)
 - [Wikipedia — Renewable energy](https://en.wikipedia.org/wiki/Renewable_energy)
+- [Wikipedia — Climate change](https://en.wikipedia.org/wiki/Climate_change)
+- [Wikipedia — Hurricanes](https://en.wikipedia.org/wiki/Atlantic_hurricane_season)
+- [Wikipedia — Wildfires in the United States](https://en.wikipedia.org/wiki/List_of_United_States_wildfires)
+- [Wikipedia — Environmental policy of the United States](https://en.wikipedia.org/wiki/Environmental_policy_of_the_United_States)
 
 ### Crime and Public Safety
 
-Use verified reporting and official records when covering arrests, investigations, court proceedings, correctional systems, emergency preparedness, transportation safety, and major disasters.
+Use verified reporting and official records when covering arrests, investigations, court proceedings, correctional systems, emergency preparedness, transportation safety, disasters, terrorism, and major public-safety events.
 
 - [Federal Bureau of Investigation — Crime Data Explorer](https://cde.ucr.cjis.gov/)
 - [Bureau of Justice Statistics](https://bjs.ojp.gov/)
 - [U.S. Department of Justice](https://www.justice.gov/)
 - [National Transportation Safety Board](https://www.ntsb.gov/)
 - [Wikipedia — Crime in the United States](https://en.wikipedia.org/wiki/Crime_in_the_United_States)
+- [Wikipedia — Law enforcement in the United States](https://en.wikipedia.org/wiki/Law_enforcement_in_the_United_States)
+- [Wikipedia — Terrorism in the United States](https://en.wikipedia.org/wiki/Terrorism_in_the_United_States)
+- [Wikipedia — Prison population](https://en.wikipedia.org/wiki/Prison_population)
 
 ### Education
 
-Track federal education policy, state accountability, educational assessments, school funding, teacher workforce issues, special education, curriculum debates, and student privacy.
+Track federal education policy, state accountability, educational assessments, school funding, teacher workforce issues, special education, curriculum debates, higher education, and student privacy.
 
 - [U.S. Department of Education — Laws and Policy](https://www.ed.gov/laws-and-policy)
 - [U.S. Department of Education — Newsroom](https://www.ed.gov/news)
 - [U.S. Department of Education — IDEA](https://sites.ed.gov/idea/)
 - [Student Privacy Policy Office](https://studentprivacy.ed.gov/)
 - [Wikipedia — Education in the United States](https://en.wikipedia.org/wiki/Education_in_the_United_States)
+- [Wikipedia — Higher education in the United States](https://en.wikipedia.org/wiki/Higher_education_in_the_United_States)
+- [Wikipedia — Standardized testing](https://en.wikipedia.org/wiki/Standardized_test)
+- [Wikipedia — Student financial aid](https://en.wikipedia.org/wiki/Student_financial_aid_in_the_United_States)
+
+### Transportation and Infrastructure
+
+Follow roads, bridges, rail, airports, aviation, shipping, public transit, broadband, energy infrastructure, construction, and federal transportation safety.
+
+- [Federal Aviation Administration](https://www.faa.gov/newsroom)
+- [Federal Highway Administration](https://highways.dot.gov/newsroom)
+- [Federal Transit Administration](https://www.transit.dot.gov/news)
+- [National Transportation Safety Board](https://www.ntsb.gov/)
+- [U.S. Department of Transportation](https://www.transportation.gov/newsroom)
+- [Wikipedia — Transportation in the United States](https://en.wikipedia.org/wiki/Transportation_in_the_United_States)
+- [Wikipedia — Infrastructure in the United States](https://en.wikipedia.org/wiki/Infrastructure_of_the_United_States)
+- [Wikipedia — Rail transportation in the United States](https://en.wikipedia.org/wiki/Rail_transportation_in_the_United_States)
+
+### Space and Astronomy
+
+Cover missions, launches, satellites, lunar exploration, planetary science, astronomy discoveries, national security in space, and the commercial space industry.
+
+- [NASA](https://www.nasa.gov/news/)
+- [NASA Astrophysics](https://science.nasa.gov/astrophysics/)
+- [National Science Foundation](https://www.nsf.gov/)
+- [Wikipedia — NASA](https://en.wikipedia.org/wiki/NASA)
+- [Wikipedia — Space exploration](https://en.wikipedia.org/wiki/Space_exploration)
+- [Wikipedia — Commercial spaceflight](https://en.wikipedia.org/wiki/Commercial_spaceflight)
+- [Wikipedia — Astronomy](https://en.wikipedia.org/wiki/Astronomy)
 
 ### Child Safety and Welfare
 
@@ -121,10 +172,11 @@ Track federal education policy, state accountability, educational assessments, s
   - Source: [Administration for Children and Families — Child Welfare priorities](https://acf.gov/cb/about/current-priorities-issues)
 - **Funding and prevention:** Federal, state, and local programs support prevention and response work, while state agencies typically deliver direct child-protection services.
   - Source: [Government Spending to Prevent and Respond to Child Abuse and Neglect — Bipartisan Policy Center](https://bipartisanpolicy.org/explainer/government-spending-to-prevent-and-respond-to-child-abuse-and-neglect/)
+- **Wikipedia reference:** [Child abuse](https://en.wikipedia.org/wiki/Child_abuse), [Child welfare](https://en.wikipedia.org/wiki/Child_welfare), and [Foster care](https://en.wikipedia.org/wiki/Foster_care).
 
 ### Culture and Society
 
-Cover arts, religion, demographic change, media, communities, civil society, immigration, social movements, and other social trends. Attribute cultural claims to representative surveys or authoritative reporting.
+Cover arts, religion, demographic change, media, communities, civil society, immigration, social movements, fashion, food, entertainment, and other social trends. Attribute cultural claims to representative surveys or authoritative reporting.
 
 - [U.S. Census Bureau — Demographics](https://www.census.gov/topics/population.html)
 - [National Endowment for the Arts](https://www.arts.gov/)
@@ -132,6 +184,8 @@ Cover arts, religion, demographic change, media, communities, civil society, imm
 - [Smithsonian Institution](https://www.si.edu/)
 - [Wikipedia — Culture of the United States](https://en.wikipedia.org/wiki/Culture_of_the_United_States)
 - [Wikipedia — Demographics of the United States](https://en.wikipedia.org/wiki/Demographics_of_the_United_States)
+- [Wikipedia — Social issues in the United States](https://en.wikipedia.org/wiki/Social_issues_in_the_United_States)
+- [Wikipedia — Religion in the United States](https://en.wikipedia.org/wiki/Religion_in_the_United_States)
 
 ### Sports
 
@@ -141,10 +195,12 @@ Distinguish on-field results from labor, safety, betting, education, finance, an
 - [U.S. Olympic & Paralympic Committee](https://www.usopc.org/)
 - [National Collegiate Athletic Association News](https://www.ncaa.org/news)
 - [Wikipedia — Sports in the United States](https://en.wikipedia.org/wiki/Sports_in_the_United_States)
+- [Wikipedia — Major professional sports leagues](https://en.wikipedia.org/wiki/Major_professional_sports_leagues_in_the_United_States_and_Canada)
+- [Wikipedia — College sports](https://en.wikipedia.org/wiki/College_sports)
 
 ### International Affairs and Conflicts
 
-Report diplomacy, foreign policy, conflict, trade, international organizations, global health, sanctions, wars, alliances, and humanitarian developments while noting what is confirmed by primary records.
+Report diplomacy, foreign policy, conflict, trade, international organizations, global health, sanctions, wars, alliances, migration, and humanitarian developments while noting what is confirmed by primary records.
 
 - [U.S. Department of State](https://www.state.gov/)
 - [National Security Council](https://www.whitehouse.gov/nsc/)
@@ -153,6 +209,9 @@ Report diplomacy, foreign policy, conflict, trade, international organizations, 
 - [Council on Foreign Relations](https://www.cfr.org/)
 - [Wikipedia — Foreign relations of the United States](https://en.wikipedia.org/wiki/Foreign_relations_of_the_United_States)
 - [Wikipedia — List of ongoing armed conflicts](https://en.wikipedia.org/wiki/List_of_ongoing_armed_conflicts)
+- [Wikipedia — International relations](https://en.wikipedia.org/wiki/International_relations)
+- [Wikipedia — United Nations](https://en.wikipedia.org/wiki/United_Nations)
+- [Wikipedia — NATO](https://en.wikipedia.org/wiki/NATO)
 
 ## Recent-Events Checklist
 
@@ -160,8 +219,9 @@ Before publishing or linking a developing story, check:
 
 - Whether a federal or state agency has issued a release or dataset
 - Whether the claim appears in a major public record, court filing, press conference, or peer-reviewed report
-- Whether a border, immigration, military, disaster, or policy claim reflects a proposed measure or an actual change
+- Whether a border, immigration, military, disaster, economic, or policy claim reflects a proposed measure or an actual change
 - Whether the report distinguishes confirmed events from allegations, forecasts, or analysis
+- Whether the report identifies the affected area, date, population, and source
 - Whether named people or affected minors are protected appropriately
 - Whether updates, corrections, and later developments are included
 
@@ -180,6 +240,7 @@ The Federal Interagency Forum on Child and Family Statistics provides a broad an
 - **Check dates:** Revisit agency reports and newsroom updates before citing them.
 - **Avoid misleading averages:** Identify geographic scope, sampling methods, definitions, and confidence intervals where relevant.
 - **Separate news from analysis:** Distinguish reporting, official statements, opinion, forecasts, and expert commentary.
+- **Compare reference and news sources:** Wikipedia can provide context, while primary sources and reputable news organizations should verify current events.
 
 ## Reliable Sources
 
@@ -198,8 +259,11 @@ The Federal Interagency Forum on Child and Family Statistics provides a broad an
 - [Child Welfare Information Gateway](https://www.childwelfare.gov/)
 - [U.S. Department of Justice](https://www.justice.gov/)
 - [U.S. Department of State](https://www.state.gov/)
+- [NASA](https://www.nasa.gov/news/)
+- [National Transportation Safety Board](https://www.ntsb.gov/)
 - [Wikipedia — Main Page](https://en.wikipedia.org/wiki/Main_Page)
 - [Wikipedia — Current events portal](https://en.wikipedia.org/wiki/Portal:Current_events)
+- [Wikipedia — List of current wars](https://en.wikipedia.org/wiki/List_of_current_wars)
 
 ## Suggested Pages
 
@@ -211,6 +275,8 @@ The Federal Interagency Forum on Child and Family Statistics provides a broad an
 - Environment and Climate
 - Crime and Public Safety
 - Education and Assessment
+- Transportation and Infrastructure
+- Space and Astronomy
 - Child Safety and Welfare
 - Culture and Society
 - Sports
