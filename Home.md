@@ -1,4 +1,4 @@
-# United States Child-Safety and Education Research Wiki
+# United States Child-Safety and Education and other news Research Wiki
 
 This repository contains a starting point for a public research wiki about recent U.S. child-welfare, child-endangerment, education-assessment, and child-well-being developments.
 
