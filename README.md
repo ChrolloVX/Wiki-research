@@ -393,6 +393,8 @@ A spin-off company, TikTok USDS Joint Venture LLC was formed on 22 January 2026 
 
 Its parent company, Beijing-based ByteDance, is owned by founders and Chinese investors, other global investors, and employees.[20] One of ByteDance's main domestic subsidiaries is owned by Chinese state funds and entities through a 1% golden share.[21][22][23] Employees have reported that multiple overlaps exist between TikTok and ByteDance in terms of personnel management and product development.[24][25][26][27] TikTok says that since 2020, its US-based CEO is responsible for making important decisions, and has downplayed its China connection.[27]
 
+https://en.wikipedia.org/wiki/TikTok
+
 ## Suggested Pages
 
 - Politics and Elections
