@@ -344,6 +344,14 @@ The Federal Interagency Forum on Child and Family Statistics provides a broad an
 
 - Source: [America’s Children — Federal Interagency Forum](https://www.childstats.gov/)
 
+### Roblox is an online platform for creating and playing games, released in 2006 by David Baszucki and Erik Cassel under Roblox Corporation.
+
+Users can create experiences with Roblox Studio, many of which use the Lua-based Luau programming language. Roblox is free to join, but virtual currency called Robux is sold for cosmetic items, perks, and access to paid experiences. Creators can earn revenue through Robux purchases and developer programs.
+
+It is popular with younger users, so account privacy settings and online interactions are worth configuring.
+
+Sources:https://en.wikipedia.org/wiki/Roblox
+
 ## Reading and Safety Guidance
 
 - **Distinguish allegations from findings:** News reports may describe accusations, investigations, or arrests. A court finding or official determination is stronger evidence than an allegation alone.
