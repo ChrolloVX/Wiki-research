@@ -148,6 +148,8 @@ Fordham University – Rose Hill Campus — Private research university offering
  sources:https://www.cuny.edu/
          https://www.nycschoolsaccount.nyc/
 
+ Sources:https://www.youtube.com/
+
 ### China Manufacturing, Supply Chains, and International Business
 
 Cover factories, exports, supplier concentration, component availability, logistics, tariffs, industrial policy, labor, environmental practices, and efforts to move production among China, India, Vietnam, Mexico, and other countries. Confirm trade and production figures through government statistics, customs records, company filings, and reputable financial reporting.
