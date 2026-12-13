@@ -115,6 +115,17 @@ A short nap, morning daylight, and consistent bedtimes can help. Persistent dayt
 
 Sources: https://en.wikipedia.org/wiki/Circadian_rhythm
 
+## Bronx Public Middle Schools
+
+- **Riverdale / Kingsbridge Academy (MS/HS 141)** — Grades 6–12; strong academics and extracurricular programs.
+- **Junior High School 190 Russell Sage** — Grades 6–8; established community reputation and broad academic programming.
+- **The Bronx School for the Gifted and Talented** — Grades 4–8; advanced academics and a STEM focus.
+- **MS 223 Laboratory School of Finance and Technology** — Grades 6–8; STEM, finance, and technology programs.
+- **In-Tech Academy (MS/HS 368)** — Grades 6–12; computer science and college-preparatory programs.
+
+ sources : https://www.myschools.nyc/
+           https://schools.nyc.gov/
+
 ### China Manufacturing, Supply Chains, and International Business
 
 Cover factories, exports, supplier concentration, component availability, logistics, tariffs, industrial policy, labor, environmental practices, and efforts to move production among China, India, Vietnam, Mexico, and other countries. Confirm trade and production figures through government statistics, customs records, company filings, and reputable financial reporting.
