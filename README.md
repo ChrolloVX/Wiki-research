@@ -126,6 +126,16 @@ Sources: https://en.wikipedia.org/wiki/Circadian_rhythm
  sources : https://www.myschools.nyc/
            https://schools.nyc.gov/
 
+### Bronx Public High Schools
+
+Bronx High School of Science — Highly selective STEM-focused school with strong college preparation and research opportunities.
+The Bronx High School for Writing and Communication Arts — Communication, writing, media, and college-preparatory programs.
+Celestial High School — Emphasis on individualized instruction and a supportive, small-school environment.
+Christopher Columbus High School — Variety of academic and career-oriented programs.
+High School of American Studies at Lehman College — Selective humanities and social sciences program affiliated with Lehman College.
+
+ sources:https://www.myschools.nyc/
+         https://schools.nyc.gov/
 ### China Manufacturing, Supply Chains, and International Business
 
 Cover factories, exports, supplier concentration, component availability, logistics, tariffs, industrial policy, labor, environmental practices, and efforts to move production among China, India, Vietnam, Mexico, and other countries. Confirm trade and production figures through government statistics, customs records, company filings, and reputable financial reporting.
