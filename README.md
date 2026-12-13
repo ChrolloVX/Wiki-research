@@ -107,13 +107,13 @@ Track product launches, earnings, advertising, retail, corporate strategy, labor
 - [Wikipedia — Consumer electronics](https://en.wikipedia.org/wiki/Consumer_electronics)
 - [Wikipedia — Consumer market](https://en.wikipedia.org/wiki/Consumer_market)
 
-Casual research topic: Why you feel sleepy at the same times each day
+### Casual research topic: Why you feel sleepy at the same times each day
 
 Your sleepiness is mainly driven by your circadian rhythm—a roughly 24-hour internal clock—and sleep pressure, which builds the longer you stay awake. Yawning often occurs during transitions between alertness and sleep, but it is not simply a sign that you need oxygen.
 
 A short nap, morning daylight, and consistent bedtimes can help. Persistent daytime sleepiness may warrant a conversation with a doctor.
 
-Sources: Circadian rhythm — Wikipedia, Yawn — Wikipedia
+Sources: https://en.wikipedia.org/wiki/Circadian_rhythm
 
 ### China Manufacturing, Supply Chains, and International Business
 
