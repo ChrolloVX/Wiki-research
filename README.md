@@ -1,6 +1,6 @@
 # United States News and Public Policy Research Wiki
 
-> **Scope:** Current U.S. developments across government, public safety, education, health, science, the economy, culture, borders and immigration, foreign affairs, disasters, transportation, space, and the environment.  
+> **Scope:** Current U.S. developments across government, public safety, education, health, science, the economy, culture, borders and immigration, foreign affairs, disasters, transportation, space, and the environment  and daily casual everyday things.  
 > **Information standard:** Prioritize primary government documents, official agency publications, established reference sources, and reputable reporting. Verify major claims with linked sources.
 
 ## Topic Search
@@ -106,6 +106,14 @@ Track product launches, earnings, advertising, retail, corporate strategy, labor
 - [Wikipedia — Multinational corporation](https://en.wikipedia.org/wiki/Multinational_corporation)
 - [Wikipedia — Consumer electronics](https://en.wikipedia.org/wiki/Consumer_electronics)
 - [Wikipedia — Consumer market](https://en.wikipedia.org/wiki/Consumer_market)
+
+Casual research topic: Why you feel sleepy at the same times each day
+
+Your sleepiness is mainly driven by your circadian rhythm—a roughly 24-hour internal clock—and sleep pressure, which builds the longer you stay awake. Yawning often occurs during transitions between alertness and sleep, but it is not simply a sign that you need oxygen.
+
+A short nap, morning daylight, and consistent bedtimes can help. Persistent daytime sleepiness may warrant a conversation with a doctor.
+
+Sources: Circadian rhythm — Wikipedia, Yawn — Wikipedia
 
 ### China Manufacturing, Supply Chains, and International Business
 
