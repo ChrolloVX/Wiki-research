@@ -1,6 +1,6 @@
 # United States News and Public Policy Research Wiki
 
-> **Scope:** Current U.S. developments across government, public safety, education, health, science, the economy, culture, borders and immigration, foreign affairs, disasters, transportation, space, and the environment  and daily casual everyday things.  
+> **Scope:** Current U.S. developments across government, public safety, education, health, science, the economy, culture, borders and immigration, foreign affairs, disasters, transportation, space, and the environment  and daily casual everyday things and  schools for children.  
 > **Information standard:** Prioritize primary government documents, official agency publications, established reference sources, and reputable reporting. Verify major claims with linked sources.
 
 ## Topic Search
