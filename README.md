@@ -136,6 +136,18 @@ High School of American Studies at Lehman College — Selective humanities and s
 
  sources:https://www.myschools.nyc/
          https://schools.nyc.gov/
+
+### Bronx Colleges
+
+Bronx Community College (CUNY) — Associate degrees, certificates, workforce programs, and transfer pathways.
+Lehman College (CUNY) — Broad undergraduate and graduate programs, with strengths in education, nursing, business, and the arts.
+Hostos Community College (CUNY) — Affordable associate degrees and career programs, with bilingual and continuing education options.
+Manhattan College — Private undergraduate and graduate programs with a strong engineering, education, and business focus.
+Fordham University – Rose Hill Campus — Private research university offering liberal arts, sciences, business, law, and professional programs.
+
+ sources:https://www.cuny.edu/
+         https://www.nycschoolsaccount.nyc/
+
 ### China Manufacturing, Supply Chains, and International Business
 
 Cover factories, exports, supplier concentration, component availability, logistics, tariffs, industrial policy, labor, environmental practices, and efforts to move production among China, India, Vietnam, Mexico, and other countries. Confirm trade and production figures through government statistics, customs records, company filings, and reputable financial reporting.
